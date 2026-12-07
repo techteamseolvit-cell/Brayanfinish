@@ -141,3 +141,7 @@
  .bf .bf-button,.bf .bf-cardart img{transition:none}
  .bf .bf-button:active,.bf .bf-cardlink:hover img{transform:none}
 }
+/* v2: preserve the layout while equalizing the photo and diagram crops. */
+.bf .bf-heropic img{object-position:center 59%}
+.bf .bf-cardart img,.bf .bf-detail>img,.bf .bf-sample>img{aspect-ratio:1.5;object-fit:cover;object-position:center 58%}
+.bf .bf-subart img{object-position:center 58%}

@@ -15,7 +15,7 @@ Los borradores llevan noindex,nofollow. Activa la indexación solo en el entorno
 ## Finish Gallery · gallery.html
 - Frase clave: Finish gallery in Brockton
 - Título SEO / OG (48): Finish Gallery in Brockton, MA | Brayan’s Finish
-- Descripción meta / OG (144): Finish gallery in Brockton, MA with illustrations of interior trim, stairs and deck surfaces. Explore the details before requesting an estimate.
+- Descripción meta / OG (139): Finish gallery in Brockton, MA with interior shelving and stair project photos from Brayan’s Finish, plus an illustration of deck surfaces.
 
 ## About · about.html
 - Frase clave: Brayan’s Finish in Brockton

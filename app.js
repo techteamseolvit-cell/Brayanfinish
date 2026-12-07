@@ -33,7 +33,7 @@
         for (const item of buttons) item.setAttribute('aria-pressed', String(item === button));
         for (const card of cards) card.hidden = type !== 'all' && type !== card.dataset.detail;
         const n = cards.filter(card => !card.hidden).length;
-        status.textContent = n + (n === 1 ? ' illustration shown.' : ' illustrations shown.');
+        status.textContent = n + (n === 1 ? ' item shown.' : ' items shown.');
       });
     }
   }

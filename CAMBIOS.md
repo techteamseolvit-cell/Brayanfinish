@@ -1,5 +1,11 @@
 # Historial de versiones
 
+## v2 · Fotos publicadas por Brayan’s Finish
+
+- Foto de escalera en la portada y en su servicio; foto de mueble empotrado en proceso en la galería y en el servicio de interiores.
+- Galería distingue fotos de la empresa e ilustración de deck. Los recortes se ajustaron sin cambiar el diseño ni el recorrido de contacto. Se mantuvieron las nueve páginas y se regeneraron las versiones de Elementor.
+- La v1 y sus activos originales quedan intactos. No se publicó nada.
+
 ## v1 · Primera propuesta multipágina
 
 - Nueve páginas enlazadas, recorrido para pedir presupuesto por llamada, dos vistas para revisión y nueve versiones Elementor.

@@ -1,10 +1,10 @@
-# Brayan’s Finish · Propuesta web multipágina v1
+# Brayan’s Finish · Propuesta web multipágina v2
 
 Propuesta privada en inglés para Brayan’s Finish, Brockton, Massachusetts. No se publicó nada ni se modificó el dominio, la web anterior, Google o Facebook.
 
 ## Abrir la propuesta
 
-Extrae todo el ZIP. Abre index.html en el navegador. Las 9 páginas y sus ilustraciones funcionan localmente. Las llamadas y Google requieren los servicios normales del dispositivo. Las capturas de escritorio y móvil se incluyen en capturas/.
+Extrae todo el ZIP. Abre index.html en el navegador. Las 9 páginas y sus imágenes funcionan localmente. Las llamadas y Google requieren los servicios normales del dispositivo. Las capturas de escritorio y móvil se incluyen en capturas/.
 
 | Archivo | Página |
 |---|---|
@@ -13,14 +13,14 @@ Extrae todo el ZIP. Abre index.html en el navegador. Las 9 páginas y sus ilustr
 | interior.html | Interior Finishing |
 | stairs.html | Stair Finishing |
 | decks.html | Deck Finishing |
-| gallery.html | Finish Gallery (ilustraciones) |
+| gallery.html | Finish Gallery (fotos y concepto de deck) |
 | about.html | About |
 | process.html | Estimate Guide |
 | contact.html | Contact |
 
 ## GitHub Pages, solo si decides alojar una vista previa
 
-Sube los nueve HTML, style.css, app.js, assets/ y .nojekyll al repositorio que elijas. Conserva las rutas relativas y mantén noindex en la vista previa. noindex no protege el acceso: para revisión privada usa el ZIP local o un entorno con autenticación. No se creó ni se subió ningún repositorio.
+Sube los nueve HTML, style.css, app.js, assets/ y .nojekyll al repositorio que elijas. Conserva las rutas relativas y mantén noindex en la vista previa. noindex no protege el acceso: para revisión privada usa el ZIP local o un entorno con autenticación. No se creó ni se subió ningún repositorio. Si ya subiste v1, vuelve a subir esos mismos archivos y la carpeta assets de la v2 a la raíz del repositorio. No subas el ZIP, elementor/, capturas/ ni los documentos Markdown a la raíz pública. La v2 no usa hero.webp ni hero-sm.webp de la v1; si ya los subiste, puedes retirar esas dos imágenes.
 
 ## Elementor / WordPress
 
@@ -31,6 +31,6 @@ Rutas previstas: /, /services/, /interior/, /stairs/, /decks/, /gallery/, /about
 ## Antes de publicar
 
 1. Confirmar servicios exactos por categoría y municipios atendidos. No se incluyó un radio ni instalación, reparación, garantía o presupuesto gratuito como promesas.
-2. Sustituir el nombre tipográfico y la marca provisional por el logo aprobado y la paleta oficial, si existen. Sustituir vistas ilustrativas por fotos autorizadas del cliente y completar pies de foto reales. La galería actual no se presenta como portafolio.
+2. Sustituir el nombre tipográfico y la marca provisional por el logo aprobado y la paleta oficial, si existen. Confirmar permiso del cliente para las dos fotos que publicó en Google Maps. Agregar originales si te los comparte. El dibujo de deck queda identificado como ilustración hasta tener una foto de esa categoría.
 3. Si desean un formulario, confirmar proveedor, destino, consentimiento y detección de spam. Agregar y probar la entrega real con un envío autorizado. Por ahora, todas las páginas llevan a una llamada directa al teléfono publicado; no se simula un envío.
 4. Verificar conexión del dominio, SSL y, si se reemplaza un sitio anterior, conservar rutas existentes o redirigirlas. Probar el sitio en el tema definitivo y en teléfonos reales. Configurar canónicas e indexación al aprobar publicación.
