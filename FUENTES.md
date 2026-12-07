@@ -15,3 +15,7 @@
 ## Imágenes de referencia v3
 - Tres visuales fotorrealistas generados para la propuesta: gabinetes y molduras de roble, escalera con peldaños de roble, y deck de madera teñida. Archivos locales interior-reference, stairs-reference y decks-reference, en dos tamaños WebP cada uno. No se editaron ni sustituyeron las dos fotografías reales de la v2.
 - Las piezas generadas están identificadas en las fichas, cabeceras de servicio y, para el deck, en la galería. Ninguna se presenta como trabajo ejecutado por Brayan’s Finish. En v3 no se publican los dibujos de versiones anteriores.
+
+## Portadas v4
+- About: taller ilustrativo de carpintería. Process: muestras de acabado y perfiles de moldura. Contact: una entrada residencial con puerta y molduras de roble. Cada portada usa una referencia distinta generada con IA y marcada como tal. No son fotografías del taller, del equipo, de propiedades o de obras de Brayan’s Finish.
+- Se respetaron las fotos reales y las referencias de servicios de la v3. Los archivos originales de generación quedan conservados y los activos del ZIP están optimizados en dos tamaños WebP por imagen.

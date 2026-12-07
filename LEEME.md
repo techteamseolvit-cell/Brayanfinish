@@ -1,4 +1,4 @@
-# Brayan’s Finish · Propuesta web multipágina v3
+# Brayan’s Finish · Propuesta web multipágina v4
 
 Propuesta privada en inglés para Brayan’s Finish, Brockton, Massachusetts. No se publicó nada ni se modificó el dominio, la web anterior, Google o Facebook.
 
@@ -20,7 +20,7 @@ Extrae todo el ZIP. Abre index.html en el navegador. Las 9 páginas y sus imáge
 
 ## GitHub Pages, solo si decides alojar una vista previa
 
-Sube los nueve HTML, style.css, app.js, assets/ y .nojekyll al repositorio que elijas. Conserva las rutas relativas y mantén noindex en la vista previa. noindex no protege el acceso: para revisión privada usa el ZIP local o un entorno con autenticación. No se creó ni se subió ningún repositorio. Si ya subiste una versión anterior, reemplaza los 9 HTML, style.css, app.js y los archivos de assets/ con los de la v3 en la raíz del mismo repositorio. No hace falta cambiar la configuración de Pages. No subas el ZIP, elementor/, capturas/ ni los documentos Markdown a la raíz pública. Si deseas limpiar archivos sobrantes, la v3 ya no usa hero.webp ni hero-sm.webp de la v1, ni los dibujos interior.svg, stairs.svg y decks.svg.
+Sube los nueve HTML, style.css, app.js, assets/ y .nojekyll al repositorio que elijas. Conserva las rutas relativas y mantén noindex en la vista previa. noindex no protege el acceso: para revisión privada usa el ZIP local o un entorno con autenticación. No se creó ni se subió ningún repositorio. Si ya subiste una versión anterior, reemplaza los 9 HTML, style.css, app.js y los archivos de assets/ con los de la v4 en la raíz del mismo repositorio. No hace falta cambiar la configuración de Pages. Si ya subiste específicamente la v3, para esta corrección solo reemplaza about.html, process.html y contact.html y agrega los seis WebP nuevos de about-reference, process-reference y contact-reference en assets/. Si tienes una versión anterior, usa el paquete completo. No subas el ZIP, elementor/, capturas/ ni los documentos Markdown a la raíz pública. Si deseas limpiar archivos sobrantes, la v4 ya no usa hero.webp ni hero-sm.webp de la v1, ni los dibujos interior.svg, stairs.svg y decks.svg.
 
 ## Elementor / WordPress
 

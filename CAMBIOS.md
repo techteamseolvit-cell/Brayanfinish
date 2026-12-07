@@ -1,5 +1,10 @@
 # Historial de versiones
 
+## v4 · Portadas de About, Process y Contact
+
+- Tres portadas independientes: taller, muestras de acabado y entrada residencial. Son referencias generadas con IA, con etiqueta visible.
+- Se sustituyeron los gráficos decorativos de esas tres portadas. Los otros seis HTML estáticos, la hoja de estilos y el JavaScript no cambiaron. Paleta, textos, botones de contacto, rutas, galería y fotos reales se conservaron. Se regeneraron los fragmentos de Elementor y las capturas. No se publicó nada.
+
 ## v3 · Referencias fotorrealistas para servicios
 
 - Tres referencias generadas sustituyen los dibujos en las fichas y cabeceras de servicios. La galería conserva las dos fotos de Brayan’s Finish y diferencia la referencia generada del deck.
