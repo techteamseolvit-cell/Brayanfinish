@@ -145,3 +145,6 @@
 .bf .bf-heropic img{object-position:center 59%}
 .bf .bf-cardart img,.bf .bf-detail>img,.bf .bf-sample>img{aspect-ratio:1.5;object-fit:cover;object-position:center 58%}
 .bf .bf-subart img{object-position:center 58%}
+/* v3: credit the reference images right where they are displayed. */
+.bf .bf-cardart{position:relative}
+.bf .bf-reference-badge{position:absolute;inset:auto auto .62rem .62rem;max-width:calc(100% - 1.24rem);padding:.28rem .48rem;background:#211e1b;color:var(--cream);border-radius:2px;font-size:.69rem;font-weight:600;line-height:1.25}

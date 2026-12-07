@@ -11,3 +11,7 @@
 - Foto 4: escalera con peldaños de madera, contrahuellas blancas y pasamanos de madera. Brayan’s Finish, Google Maps, mayo de 2026. Fuente de 637 × 696; WebP de 637 y 420 px, sin ampliación. Portada, servicio y galería.
 - Foto 1: mueble empotrado de madera sin acabado, en proceso. Brayan’s Finish, Google Maps, mayo de 2026. Fuente de 1170 × 1432; WebP de 1120 y 420 px. Galería y servicio de interiores.
 - Se verificaron visualmente las publicaciones y su atribución a Brayan’s Finish. Se usaron copias de Google Maps, no archivos directos del cliente. Confirma con el cliente el permiso para republicarlas y pide originales si los tiene. No se confundieron las fotos de casas ni el dibujo de deck con proyectos verificados.
+
+## Imágenes de referencia v3
+- Tres visuales fotorrealistas generados para la propuesta: gabinetes y molduras de roble, escalera con peldaños de roble, y deck de madera teñida. Archivos locales interior-reference, stairs-reference y decks-reference, en dos tamaños WebP cada uno. No se editaron ni sustituyeron las dos fotografías reales de la v2.
+- Las piezas generadas están identificadas en las fichas, cabeceras de servicio y, para el deck, en la galería. Ninguna se presenta como trabajo ejecutado por Brayan’s Finish. En v3 no se publican los dibujos de versiones anteriores.

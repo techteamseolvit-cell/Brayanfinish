@@ -1,4 +1,4 @@
-# QA técnico y visual · Brayan’s Finish v2
+# QA técnico y visual · Brayan’s Finish v3
 
 - Chromium: 72 combinaciones (9 páginas, 4 anchos de 320/390/768/1440 px, versiones estática y Elementor simulada).
 - Verificados: navegación por teclado, foco visible, cierre del menú con Escape, enlaces y anclas, galería filtrable, FAQ, imágenes, llamadas y CTA, movimiento reducido, barras móviles y reflujo con 200 % de texto.

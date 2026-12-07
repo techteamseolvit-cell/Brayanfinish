@@ -1,5 +1,10 @@
 # Historial de versiones
 
+## v3 · Referencias fotorrealistas para servicios
+
+- Tres referencias generadas sustituyen los dibujos en las fichas y cabeceras de servicios. La galería conserva las dos fotos de Brayan’s Finish y diferencia la referencia generada del deck.
+- La foto real de la escalera sigue en la portada. Se mantuvieron las nueve páginas, rutas, identidad de la propuesta y CTA. Se regeneraron los widgets Elementor y las capturas. v1 y v2 siguen intactas; no se publicó nada.
+
 ## v2 · Fotos publicadas por Brayan’s Finish
 
 - Foto de escalera en la portada y en su servicio; foto de mueble empotrado en proceso en la galería y en el servicio de interiores.
